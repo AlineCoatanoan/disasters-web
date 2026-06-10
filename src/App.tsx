@@ -227,9 +227,9 @@ export default function App() {
     if (intervalRef.current) return
 
     intervalRef.current = window.setInterval(async () => {
-      for (let i = 0; i < 2; i++) {
-        fetch(`http://localhost:5001/api/payload?${Date.now()}_${i}`)
-      }
+      //for (let i = 0; i < 2; i++) {
+      //  fetch(`http://localhost:5001/api/payload?${Date.now()}_${i}`)
+      //}
 
       try {
         const { memory, load, rps } = await fetch('http://localhost:5001/api/server', {
