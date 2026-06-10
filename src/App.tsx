@@ -97,14 +97,21 @@ export default function App() {
       scene.add(cube)
     }
     const animate = () => {
-      let i = 0
+      /*let i = 0
       scene.traverse((o: any) => {
         if (o.isMesh) {
           o.rotation.x += 0.002 * ((i % 3) + 1)
           o.rotation.y += 0.003 * ((i % 4) + 1)
         }
         i++
-      })
+      })*/
+
+        scene.children.forEach((o: any) => {
+          if (o.isMesh) {
+            o.rotation.x += 0.002 
+            o.rotation.y += 0.003 
+          }
+        })
       renderer.render(scene, camera)
       requestAnimationFrame(animate)
     }
@@ -284,8 +291,11 @@ export default function App() {
             <Zap className="w-8 h-8 text-yellow-400" />
             <h2 className="text-2xl font-bold text-white">Visualisation 3D</h2>
           </div>
-          <div className="flex justify-center">
+          {/*<div className="flex justify-center">
             <canvas ref={canvasRef} className="rounded-xl border border-white/20 shadow-2xl w-full h-96" />
+          </div>*/}
+          <div className="three-container">
+            <canvas ref={canvasRef} />
           </div>
           <p className="text-slate-300 text-center mt-4">500 cubes tournants en temps réel</p>
         </section>
