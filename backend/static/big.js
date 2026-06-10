@@ -1,4 +1,4 @@
-const link = document.createElement("link");
+/* const link = document.createElement("link");
 link.rel = "stylesheet";
 link.href = "http://localhost:5001/static/big.css";
 document.head.appendChild(link);
@@ -68,3 +68,5 @@ function slowSort(arr) {
       if (arr[i] < arr[j]) [arr[i], arr[j]] = [arr[j], arr[i]];
 }
 setTimeout(() => slowSort(giant.slice(0, 8_192)), 3_000);
+*/
+
