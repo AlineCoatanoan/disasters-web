@@ -292,7 +292,7 @@ export default function App() {
             src={ecoconception}
             alt="Illustration de l'éco-conception web et de l'optimisation des performances"
             loading="lazy"
-            className="w-65"
+            className="w-[600px]"
           />
         </section>
         {/*<section className="bg-white/10 backdrop-blur-lg rounded-2xl p-8 border border-white/20 mb-16">
