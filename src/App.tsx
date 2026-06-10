@@ -72,7 +72,7 @@ export default function App() {
   const [ready, setReady] = useState(false)
 
   const canvasRef = useRef<HTMLCanvasElement>(null)
-  const injectedRef = useRef(false)
+  //const injectedRef = useRef(false)
   const intervalRef = useRef<number>()
 
   useEffect(() => {
@@ -134,7 +134,7 @@ export default function App() {
     }
   }, [])
 
-  useEffect(() => {
+  /*useEffect(() => {
     if (injectedRef.current) return
     injectedRef.current = true
     const loadAssets = () => {
@@ -151,7 +151,7 @@ export default function App() {
     document.readyState === 'complete'
       ? loadAssets()
       : window.addEventListener('load', loadAssets, { once: true })
-  }, [])
+  }, [])*/
 
   useEffect(() => {
     const startTime = performance.now();
@@ -198,12 +198,12 @@ export default function App() {
     }
 
     // Ajout du rafraîchissement périodique
-    const interval = setInterval(computeStats, 2000);
+    //const interval = setInterval(computeStats, 2000);
 
-    return () => clearInterval(interval);
+    //return () => clearInterval(interval);
   }, []);
 
-  useEffect(() => {
+  /*useEffect(() => {
     const po = new PerformanceObserver(list => {
       const res = list.getEntries() as PerformanceResourceTiming[]
       const added = res.reduce((a, b) => a + (b.transferSize || 0), 0)
@@ -221,7 +221,7 @@ export default function App() {
     })
     po.observe({ type: 'resource', buffered: true })
     return () => po.disconnect()
-  }, [])
+  }, [])*/
 
   useEffect(() => {
     if (intervalRef.current) return
@@ -297,7 +297,7 @@ export default function App() {
           <div className="three-container">
             <canvas ref={canvasRef} />
           </div>
-          <p className="text-slate-300 text-center mt-4">500 cubes tournants en temps réel</p>
+          <p className="text-slate-300 text-center mt-4">20 cubes tournants en temps réel</p>
         </section>
       </div>
     </div>
