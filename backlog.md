@@ -82,15 +82,15 @@
 
 ---
 
-### Story 7 : 
+### Story 7 : Optimisation des animations
 
-**En tant que**  
-**je veux**  
-**afin de** 
+En tant que utilisateur récurrent,
+je veux que les animations soient moins coûteuses
+afin d'améliorer la fluidité de l'application.
 
-- 🎯 Objectif : 
+- 🎯 Objectif : réduire l'impact des animations sur les performances
 - 🧱 BP associée : 
-- 🛠️ KPI : 
+- 🛠️ KPI : temps de rendu 
 - 📅 Tag roadmap : 
 
 ---
