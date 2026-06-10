@@ -82,18 +82,18 @@ export default function App() {
     const camera = new THREE.PerspectiveCamera(75, canvas.clientWidth / canvas.clientHeight, 0.1, 1_000)
     camera.position.z = 30
     const renderer = new THREE.WebGLRenderer({ canvas, antialias: true })
-    renderer.setSize(canvas.clientWidth || 640, canvas.clientHeight || 480)
+    renderer.setSize(canvas.clientWidth || 640, canvas.clientHeight || 600)
     renderer.setPixelRatio(window.devicePixelRatio)
-    const ambient = new THREE.AmbientLight(0xffffff, 0.3)
+    const ambient = new THREE.AmbientLight(0xffffff, 1.3)
     scene.add(ambient)
-    const dir = new THREE.DirectionalLight(0xffffff, 0.8)
-    dir.position.set(25, 25, 25)
+    const dir = new THREE.DirectionalLight(0xffffff, 1)
+    dir.position.set(25, 25, 20)
     scene.add(dir)
-    for (let i = 0; i < 20; i++) {
+    for (let i = 0; i < 10; i++) {
       const mat = new THREE.MeshPhongMaterial({ color: Math.random() * 0xffffff, shininess: 80 })
-      const geo = new THREE.BoxGeometry(1 + Math.random(), 1 + Math.random(), 1 + Math.random())
+      const geo = new THREE.BoxGeometry(5 + Math.random(), 5 + Math.random(), 5 + Math.random())
       const cube = new THREE.Mesh(geo, mat)
-      cube.position.set((Math.random() - 0.5) * 50, (Math.random() - 0.5) * 50, (Math.random() - 0.5) * 50)
+      cube.position.set((Math.random() - 0.8) * 50, (Math.random() - 0.7) * 50, (Math.random() - 0.5) * 50)
       scene.add(cube)
     }
     const animate = () => {
@@ -295,9 +295,12 @@ export default function App() {
             <canvas ref={canvasRef} className="rounded-xl border border-white/20 shadow-2xl w-full h-96" />
           </div>*/}
           <div className="three-container">
-            <canvas ref={canvasRef} />
+            <canvas
+              ref={canvasRef}
+              style={{ width: '100%', height: '400px' }}
+            />
           </div>
-          <p className="text-slate-300 text-center mt-4">20 cubes tournants en temps réel</p>
+          <p className="text-slate-300 text-center mt-4">Cubes tournants en temps réel</p>
         </section>
       </div>
     </div>
