@@ -13,7 +13,7 @@ Problèmes de performance :
 
 1. **Images trop lourdes : 6.7 Mo**
 
-2. Fichiers JavaScript trop volumineux
+2. Fichiers JavaScript trop volumineux **8.9 Mo**
 
 3. Code JavaScript inutilisé
 

@@ -41,6 +41,67 @@
 - 🛠️ KPI : score accessibilité Lighthouse > 90
 - 📅 Tag roadmap : M4
 
-...
+---
+
+### Story 4 : Réduction du nombre de requêtes
+
+**En tant que** utilisateur réccurent,  
+**je veux** que l'application effectue moins de requêtes lors du chargement  
+**afin de** réduire le temps de chargement.
+
+- 🎯 Objectif : moins de 200 requêtes
+- 🧱 BP associée : 
+- 🛠️ KPI : nombre de requêtes < 200
+- 📅 Tag roadmap : 
 
 ---
+
+### Story 5 : Réduction du poids JS
+
+**En tant que** utilisateur réccurent,  
+**je veux** que l'application charge uniquement le JS nécessaire 
+**afin de** réduire le temps de chargement.
+
+- 🎯 Objectif : réduire le poids du bundle de 8.9 Mo à 6 Mo
+- 🧱 BP associée : (suppression du code inutilisé)
+- 🛠️ KPI : Taille du bundle JS
+- 📅 Tag roadmap : 
+
+---
+
+### Story 6 : Optimisation du CSS
+
+**En tant que** utilisateur reccurent
+**je veux**  sur seuls les styles necessaires soient chargés
+**afin de** améliorer la performance.
+
+- 🎯 Objectif : supprimer les styles inutilisés
+- 🧱 BP associée : 
+- 🛠️ KPI : taille des fichiers css
+- 📅 Tag roadmap : 
+
+---
+
+### Story 7 : 
+
+**En tant que**  
+**je veux**  
+**afin de** 
+
+- 🎯 Objectif : 
+- 🧱 BP associée : 
+- 🛠️ KPI : 
+- 📅 Tag roadmap : 
+
+---
+
+### Story 8 : 
+
+**En tant que**  
+**je veux**  
+**afin de** 
+
+- 🎯 Objectif : 
+- 🧱 BP associée : 
+- 🛠️ KPI : 
+- 📅 Tag roadmap : 
