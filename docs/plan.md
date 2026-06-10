@@ -56,11 +56,11 @@ Simplification des effets visuels coûteux.
 ### Ordre de réalisation
 
 Réduction du poids des images
-Réduction du poids JavaScript
+Optimisation des animations
 Optimisation du CSS
+Réduction du poids JavaScript
 Réduction du nombre de requêtes
 Chargement initial plus rapide
-Optimisation des animations
 Amélioration de l'accessibilité
 
 ### Résultats attendus

@@ -101,7 +101,7 @@ body {
 .text-xxxl  { font-size: 12rem; }
 .text-xxxxl { font-size: 16rem; }
 
-.blur-fat {
+/*.blur-fat {
   filter: blur(24px) saturate(200%) brightness(150%);
 }
 
@@ -115,4 +115,4 @@ body {
   opacity: .15;
   will-change: transform;
   animation: spin 120s linear infinite;
-}
+}*/
