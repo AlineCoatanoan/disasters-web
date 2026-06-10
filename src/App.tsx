@@ -1,4 +1,4 @@
-import React, { useEffect, useRef, useState } from 'react'
+import React, { useEffect, /*useRef,*/ useState } from 'react'
 import {
   Activity,
   Cpu,
@@ -6,15 +6,16 @@ import {
   Globe,
   MemoryStick,
   Timer,
-  Zap,
+  //Zap,
   Layers,
   FileText,
   FilePlus,
   Image,
   Cloud
 } from 'lucide-react'
-import * as THREE from 'three'
-import _ from 'lodash'
+//import * as THREE from 'three'
+//import _ from 'lodash'
+import ecoconception from '../backend/static/ecoconception.webp'
 
 type Stat = {
   bundle: number
@@ -71,11 +72,11 @@ export default function App() {
   })
   const [ready, setReady] = useState(false)
 
-  const canvasRef = useRef<HTMLCanvasElement>(null)
+  //const canvasRef = useRef<HTMLCanvasElement>(null)
   //const injectedRef = useRef(false)
-  const intervalRef = useRef<number>()
+  //const intervalRef = useRef<number>()
 
-  useEffect(() => {
+  /*useEffect(() => {
     const canvas = canvasRef.current
     if (!canvas) return
     const scene = new THREE.Scene()
@@ -93,18 +94,18 @@ export default function App() {
       const mat = new THREE.MeshPhongMaterial({ color: Math.random() * 0xffffff, shininess: 80 })
       const geo = new THREE.BoxGeometry(5 + Math.random(), 5 + Math.random(), 5 + Math.random())
       const cube = new THREE.Mesh(geo, mat)
-      cube.position.set((Math.random() - 0.8) * 50, (Math.random() - 0.7) * 50, (Math.random() - 0.5) * 50)
+      cube.position.set((Math.random() - 0.8) * 50, (Math.random() - 0.9) * 50, (Math.random() - 0.5) * 50)
       scene.add(cube)
     }
     const animate = () => {
-      /*let i = 0
+      let i = 0
       scene.traverse((o: any) => {
         if (o.isMesh) {
           o.rotation.x += 0.002 * ((i % 3) + 1)
           o.rotation.y += 0.003 * ((i % 4) + 1)
         }
         i++
-      })*/
+      })
 
         scene.children.forEach((o: any) => {
           if (o.isMesh) {
@@ -132,7 +133,7 @@ export default function App() {
         }
       })
     }
-  }, [])
+  }, [])*/
 
   /*useEffect(() => {
     if (injectedRef.current) return
@@ -223,7 +224,7 @@ export default function App() {
     return () => po.disconnect()
   }, [])*/
 
-  useEffect(() => {
+  /*useEffect(() => {
     if (intervalRef.current) return
 
     intervalRef.current = window.setInterval(async () => {
@@ -248,7 +249,7 @@ export default function App() {
     }, 1_000)
 
     return () => clearInterval(intervalRef.current)
-  }, [])
+  }, [])*/
 
   if (!ready)
     return (
@@ -267,10 +268,10 @@ export default function App() {
       </div>*/}
       <div className="relative z-10 container mx-auto px-6 py-12">
         <header className="text-center mb-16">
-          <h1 className="text-6xl font-bold bg-gradient-to-r from-purple-400 via-pink-400 to-blue-400 bg-clip-text text-transparent mb-6">
+          <h1 className="text-6xl font-bold bg-gradient-to-r from-purple-400 via-pink-400 to-blue-400 bg-clip-text text-transparent mb-8 pb-4">
             EcoTraining Platform
           </h1>
-          <p className="text-xl text-slate-300 max-w-3xl mx-auto">Plateforme d'entraînement avancée pour l'optimisation web et l'éco-conception</p>
+          <p className="text-2xl text-slate-300 max-w-3xl mx-auto">Plateforme d'entraînement avancée pour l'optimisation web et l'éco-conception</p>
         </header>
         <section className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8 mb-16">
           <Card icon={<Database className="w-8 h-8 text-purple-400" />} title="Poids HTML" value={`${(stats.bundle / 1_024).toFixed(0)} kB`} tone={color(stats.bundle, limits.weight)} tip="transferSize du document" />
@@ -286,14 +287,22 @@ export default function App() {
           <Card icon={<Activity className="w-8 h-8 text-lime-400" />} title="RPS" value={stats.rps} tone="bg-white/10 border-white/20" />
           <Card icon={<Timer className="w-8 h-8 text-yellow-400" />} title="Load page" value={`${stats.pl} ms`} tone="bg-white/10 border-white/20" />
         </section>
-        <section className="bg-white/10 backdrop-blur-lg rounded-2xl p-8 border border-white/20 mb-16">
+        <section className="flex justify-center items-center py-8">
+          <img
+            src={ecoconception}
+            alt="Illustration de l'éco-conception web et de l'optimisation des performances"
+            loading="lazy"
+            className="w-65"
+          />
+        </section>
+        {/*<section className="bg-white/10 backdrop-blur-lg rounded-2xl p-8 border border-white/20 mb-16">
           <div className="flex items-center gap-4 mb-6">
             <Zap className="w-8 h-8 text-yellow-400" />
             <h2 className="text-2xl font-bold text-white">Visualisation 3D</h2>
           </div>
-          {/*<div className="flex justify-center">
+          <div className="flex justify-center">
             <canvas ref={canvasRef} className="rounded-xl border border-white/20 shadow-2xl w-full h-96" />
-          </div>*/}
+          </div>
           <div className="three-container">
             <canvas
               ref={canvasRef}
@@ -301,7 +310,7 @@ export default function App() {
             />
           </div>
           <p className="text-slate-300 text-center mt-4">Cubes tournants en temps réel</p>
-        </section>
+        </section>*/}
       </div>
     </div>
   )
